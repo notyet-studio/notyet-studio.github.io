@@ -23,7 +23,7 @@
   font-style: normal;
   font-weight: 400 600;
   font-display: swap;
-  src: url(fonts/jetbrainsmono-cyrillic.woff2) format('woff2');
+  src: url(./jetbrainsmono-cyrillic.woff2) format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 @font-face {
@@ -31,7 +31,7 @@
   font-style: normal;
   font-weight: 400 600;
   font-display: swap;
-  src: url(fonts/jetbrainsmono-latin.woff2) format('woff2');
+  src: url(./jetbrainsmono-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
@@ -39,7 +39,7 @@
   font-style: normal;
   font-weight: 400 800;
   font-display: swap;
-  src: url(fonts/manrope-cyrillic.woff2) format('woff2');
+  src: url(./manrope-cyrillic.woff2) format('woff2');
   unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
 }
 @font-face {
@@ -47,7 +47,7 @@
   font-style: normal;
   font-weight: 400 800;
   font-display: swap;
-  src: url(fonts/manrope-latin.woff2) format('woff2');
+  src: url(./manrope-latin.woff2) format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
@@ -476,9 +476,46 @@ h1{font-size:clamp(28px,4.35vw,60px);line-height:1.09}
 .ph-in div,.rv-meta i{color:var(--muted)}
 @media(max-width:1179px){.admin,.admin.show{display:block;opacity:1;transform:none;animation:none}}
 @media(prefers-reduced-motion:reduce){.m-fill,.m-dot,.msg,.admin.show{opacity:1!important;transform:none!important}.m-o,.m-rip,.m-shine{display:none}}
+
+/* Зимнее оформление */
+@media(min-width:981px){
+ .nav-links{gap:clamp(15px,calc(5vw - 34px),26px);white-space:nowrap}
+}
+#lights,#snow{position:fixed;inset:0;pointer-events:none;overflow:hidden;user-select:none}
+#lights{width:100%;height:24px;z-index:51}
+#snow{top:76px;z-index:4;mask-image:linear-gradient(transparent,#000 8%,#000 94%,transparent)}
+#snow i{position:absolute;top:-10px;border-radius:50%;background:#fff8f4;animation:snowfall var(--time) linear infinite;animation-delay:var(--offset)}
+@keyframes snowfall{
+ 0%{transform:translate(0,0)}
+ 35%{transform:translate(var(--drift),35vh)}
+ 70%{transform:translate(0,70vh)}
+ 100%{transform:translate(var(--drift),101vh)}
+}
+#lights .warm,#lights .berry{animation:lightpulse 4s ease-in-out infinite alternate}
+#lights .berry{animation-delay:-4s}
+@keyframes lightpulse{from{opacity:.6}to{opacity:1}}
+@media(max-width:640px){#snow i:nth-child(even){display:none}}
+@media(prefers-reduced-motion:reduce){#snow{display:none}#lights .warm,#lights .berry{animation:none}}
 </style>
 </head>
 <body>
+<svg id="lights" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<radialGradient id="warmHalo"><stop stop-color="#ffd6a8" stop-opacity=".48"/><stop offset="1" stop-color="#ffbf86" stop-opacity="0"/></radialGradient>
+<radialGradient id="berryHalo"><stop stop-color="#ff6c91" stop-opacity=".54"/><stop offset="1" stop-color="#dc2a57" stop-opacity="0"/></radialGradient>
+<pattern id="winterWire" width="240" height="24" patternUnits="userSpaceOnUse">
+<path d="M0 1 Q60 19 120 1 Q180 19 240 1" stroke="#75505a" stroke-width="1" fill="none"/>
+<g transform="translate(15 4.94) rotate(-15.0)"><path d="M0 0v4" stroke="#946c5e" stroke-width="2"/><g class="warm"><circle cy="6" r="10" fill="url(#warmHalo)"/><ellipse cy="6" rx="1.9" ry="3" fill="#ffe1b9"/></g></g>
+<g transform="translate(45 9.44) rotate(-5.0)"><path d="M0 0v4" stroke="#946c5e" stroke-width="2"/><g class="berry"><circle cy="6" r="10" fill="url(#berryHalo)"/><ellipse cy="6" rx="1.9" ry="3" fill="#fb7795"/></g></g>
+<g transform="translate(75 9.44) rotate(5.0)"><path d="M0 0v4" stroke="#946c5e" stroke-width="2"/><g class="warm"><circle cy="6" r="10" fill="url(#warmHalo)"/><ellipse cy="6" rx="1.9" ry="3" fill="#ffe1b9"/></g></g>
+<g transform="translate(105 4.94) rotate(15.0)"><path d="M0 0v4" stroke="#946c5e" stroke-width="2"/><g class="warm"><circle cy="6" r="10" fill="url(#warmHalo)"/><ellipse cy="6" rx="1.9" ry="3" fill="#ffe1b9"/></g></g>
+<g transform="translate(135 4.94) rotate(-15.0)"><path d="M0 0v4" stroke="#946c5e" stroke-width="2"/><g class="berry"><circle cy="6" r="10" fill="url(#berryHalo)"/><ellipse cy="6" rx="1.9" ry="3" fill="#fb7795"/></g></g>
+<g transform="translate(165 9.44) rotate(-5.0)"><path d="M0 0v4" stroke="#946c5e" stroke-width="2"/><g class="warm"><circle cy="6" r="10" fill="url(#warmHalo)"/><ellipse cy="6" rx="1.9" ry="3" fill="#ffe1b9"/></g></g>
+<g transform="translate(195 9.44) rotate(5.0)"><path d="M0 0v4" stroke="#946c5e" stroke-width="2"/><g class="berry"><circle cy="6" r="10" fill="url(#berryHalo)"/><ellipse cy="6" rx="1.9" ry="3" fill="#fb7795"/></g></g>
+<g transform="translate(225 4.94) rotate(15.0)"><path d="M0 0v4" stroke="#946c5e" stroke-width="2"/><g class="warm"><circle cy="6" r="10" fill="url(#warmHalo)"/><ellipse cy="6" rx="1.9" ry="3" fill="#ffe1b9"/></g></g>
+</pattern></defs><rect width="100%" height="24" fill="url(#winterWire)"/></svg>
+<div id="snow" aria-hidden="true"></div>
+
 <div class="prog" id="prog"></div>
 <canvas id="net" aria-hidden="true"></canvas>
 
@@ -929,6 +966,25 @@ document.addEventListener('click',function(e){
 document.addEventListener('close',function(e){if(e.target.tagName==='DIALOG'){if(!document.querySelector('dialog[open]'))document.documentElement.style.overflow='';if(/^legal-/.test(e.target.id)&&location.hash.indexOf('legal-')>-1){history.replaceState(null,'',location.pathname+location.search)}}},true);
 function hashOpen(){var id=(location.hash||'').slice(1);if(/^legal-(offer|privacy)$/.test(id))openD(id)}
 window.addEventListener('hashchange',hashOpen);hashOpen();
+})();
+</script>
+
+<script>
+(function(){
+ const snow=document.getElementById('snow');
+ const motion=matchMedia('(prefers-reduced-motion: reduce)');
+ function renderSnow(){
+   snow.replaceChildren();
+   if(motion.matches)return;
+   const rand=Math.random;
+   for(let i=0;i<78;i++){
+     const dot=document.createElement('i'),depth=rand(),size=1.5+depth*3;
+     dot.style.cssText='left:'+rand()*100+'%;width:'+size+'px;height:'+size+'px;opacity:'+(.24+depth*.45)+';--time:'+(23-depth*12+rand()*4)+'s;--offset:-'+rand()*28+'s;--drift:'+(rand()*96-48)+'px';
+     snow.append(dot);
+   }
+ }
+ renderSnow();
+ motion.addEventListener?.('change',renderSnow);
 })();
 </script>
 </body>
