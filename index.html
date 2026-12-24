@@ -4,14 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>document.documentElement.classList.add('js');</script>
-<title>NOT YET. — боты и ИИ-автоматизация для бизнеса</title>
-<meta name="description" content="Боты в Telegram и MAX, ИИ-ассистенты и автоматизация записи для салонов, детских центров, школ и студий. Бесплатное рабочее демо под ваш бизнес.">
+<title>NOT YET. — разработка ИИ-ботов и ИИ-ассистентов для бизнеса</title><meta name="description" content="Разрабатываем ИИ-ассистентов для консультаций клиентов, приёма заявок и автоматизации бизнеса. Индивидуальная настройка от 6 990 ₽. Бесплатная демонстрация до оплаты.">
 <meta name="theme-color" content="#100d0f">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://notyet-studio.github.io/">
 <link rel="canonical" href="https://notyet-studio.github.io/">
-<meta property="og:title" content="NOT YET. — боты и ИИ-автоматизация для бизнеса">
-<meta property="og:description" content="Помогаем салонам, школам и студиям принимать заявки, отвечать по прайсу и заполнять освободившееся время. Бесплатное демо под ваш бизнес.">
+<meta property="og:title" content="NOT YET. — разработка ИИ-ботов и ИИ-ассистентов для бизнеса"><meta property="og:description" content="Разрабатываем ИИ-ассистентов для консультаций клиентов, приёма заявок и автоматизации бизнеса. Индивидуальная настройка от 6 990 ₽. Бесплатная демонстрация до оплаты.">
 <meta property="og:image" content="https://notyet-studio.github.io/og-image.png">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="ru_RU">
@@ -19,10 +17,40 @@
 <meta name="twitter:image" content="https://notyet-studio.github.io/og-image.png">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23100d0f'/%3E%3Ctext x='8' y='46' font-size='40' font-weight='800' font-family='Arial,sans-serif' fill='%23f5edef'%3EN%3C/text%3E%3Crect x='43' y='37' width='9' height='9' fill='%23a32c4d'/%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"NOT YET.","email":"notyet.agency.co@gmail.com","description":"Боты в Telegram и MAX, ИИ-ассистенты и автоматизация заявок для бизнеса","url":"https://notyet-studio.github.io/","sameAs":["https://www.tiktok.com/@not.yet567"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(fonts/jetbrainsmono-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url(fonts/jetbrainsmono-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/manrope-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 400 800;
+  font-display: swap;
+  src: url(fonts/manrope-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root{
   --bg:#100d0f; --panel:#181316; --panel-2:#21181d;
   --text:#f5edef; --muted:#aa9da3; --wine:#681c32; --wine-bright:#a32c4d;
@@ -414,6 +442,40 @@ dialog.dlg::backdrop{background:rgba(8,6,7,.8);-webkit-backdrop-filter:blur(6px)
   .v-ai .a{width:100%!important}
   .mq-in{animation:none}
 }
+:root{--muted:#bcafb5;--rose:#da9eb0}
+h1{font-size:clamp(28px,4.35vw,60px);line-height:1.09}
+.nav-links{gap:15px;letter-spacing:.04em}
+.hero-grid>*,.trial>*,.launch>*,.step{min-width:0}
+.perks,.tiles,.launch,.trial,#choices,#thread{display:grid;gap:16px}
+.perks,#choices{display:flex;flex-wrap:wrap;margin:22px 0;gap:10px 18px;font:12px/1.5 var(--mono);color:var(--rose)}
+.perks span:before{content:'✓ ';color:var(--rose)}
+.proof,.demo-note,.proj-note,.ph-in,.ph-top span,.hint{color:var(--muted)}
+.proof{max-width:510px;line-height:1.7;letter-spacing:0}
+.demo-note{text-align:center}
+.tiles{grid-template-columns:repeat(3,1fr)}
+.pairs,.trial,.launch{grid-template-columns:1fr 1fr}
+.tile,.launch,.trial{padding:clamp(22px,3vw,44px)}
+.tile .kicker{display:flex;justify-content:space-between;align-items:center;margin-bottom:26px}
+.tile h3,.trial h3,.launch h3{font-size:clamp(20px,2vw,26px);line-height:1.28;margin:0}
+.tile p,.launch p,.trial p{color:var(--muted);margin:14px 0 0}
+.launch,.plan.feat{background:linear-gradient(130deg,#451424,#1c1318 80%);border-color:#87304a}
+.launch{align-items:center;gap:5vw}
+.launch h3{margin-top:32px}
+.launch .plan{padding:0}
+.plan .pt{flex-wrap:wrap}
+.trial,#clients article,#botReviews article{margin-bottom:24px}
+#thread{display:flex;flex-direction:column;gap:9px}
+#thread .msg{font-size:15px;padding:12px 16px}
+#choices .btn{font:600 14px Manrope,system-ui;border-color:var(--rose);padding:11px 16px}
+#ticket:not(:empty){border-left:2px solid var(--rose);padding:12px 18px;margin:20px 0;color:var(--rose)}
+@media(min-width:981px){.steps{grid-template-columns:repeat(5,1fr)}.step{padding-inline:10px}.step h3{font-size:clamp(16px,1.5vw,20px)}}
+@media(max-width:1100px){.nav-links{gap:8px;font-size:10px}.plan{padding:24px 18px}}
+@media(max-width:980px){.nav-links{gap:0;max-height:calc(100dvh - 76px);overflow:auto;visibility:hidden}.nav-links.open{visibility:visible}.tiles{grid-template-columns:1fr 1fr}.trial,.launch{grid-template-columns:1fr}h1{font-size:clamp(26px,8.5vw,60px)}}
+@media(max-width:640px){.tiles{grid-template-columns:1fr}.btn{padding-inline:14px}.rv-who{flex-wrap:wrap}.hero{padding-top:96px}.hero-grid{gap:48px}.contact-card h2,h2{font-size:clamp(27px,8vw,42px)}.plan .price b{font-size:34px}.brandline .pipe{min-width:0}.rv-meta{flex-wrap:wrap}.tabs .tab{font-size:10px;padding:9px}.step,.tile,.plan,.dlg,.contact-card,.launch,.rv-card{overflow-wrap:anywhere}}
+@media(max-width:369px){.mark{width:80px}.pn{width:40px;height:40px}.pipe .fl{min-width:8px}.btn{font-size:13px}}
+.ph-in div,.rv-meta i{color:var(--muted)}
+@media(max-width:1179px){.admin,.admin.show{display:block;opacity:1;transform:none;animation:none}}
+@media(prefers-reduced-motion:reduce){.m-fill,.m-dot,.msg,.admin.show{opacity:1!important;transform:none!important}.m-o,.m-rip,.m-shine{display:none}}
 </style>
 </head>
 <body>
@@ -431,8 +493,7 @@ dialog.dlg::backdrop{background:rgba(8,6,7,.8);-webkit-backdrop-filter:blur(6px)
   <div class="wrap nav-inner">
     <a class="wordmark" href="#top" aria-label="NOT YET. — на главную">NOT YET<span>.</span></a>
     <nav class="nav-links" id="menu" aria-label="Основная навигация">
-      <a href="#services">Решения</a><a href="#niches">Для кого</a><a href="#projects">Проекты</a><a href="#plans">Пакеты</a><a href="#process">Процесс</a><a href="#reviews">Отзывы</a><a href="#faq">Вопросы</a>
-    </nav>
+<a href="#services">Возможности</a><a href="#examples">Демо</a><a href="#projects">Проекты</a><a href="#niches">Сферы</a><a href="#plans">Тарифы</a><a href="#process">Этапы</a><a href="#reviews">Отзывы</a><a href="#faq">FAQ</a>    </nav>
     <a class="nav-cta" href="https://t.me/NotYet_agencyBot?start=site" target="_blank" rel="noopener">Написать в Telegram <span aria-hidden="true">↗</span></a>
     <button class="menu-toggle" id="mt" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </div>
@@ -464,14 +525,7 @@ dialog.dlg::backdrop{background:rgba(8,6,7,.8);-webkit-backdrop-filter:blur(6px)
           <div class="pn p3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-6"/></svg><span>бизнес</span></div>
         </div>
       </div>
-      <h1>Запись и ответы <span class="out">без рутины.</span></h1>
-      <p class="lead">Делаем ботов в Telegram и MAX, ИИ-ассистентов и автоматизацию для салонов, детских центров, школ и студий. Помогаем записывать клиентов, отвечать на вопросы по прайсу и заполнять освободившееся время.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=maket" target="_blank" rel="noopener">Получить бесплатное демо <span class="btn-arrow">↗</span></a>
-        <a class="btn" href="#demo">Посмотреть демо <span class="btn-arrow">↘</span></a>
-      </div>
-      <p class="proof">Соберём рабочее демо под ваш бизнес. Запуск оплачивается после согласования.</p>
-    </div>
+<h1>ИИ-администратор<br><span class="out">для вашего бизнеса.</span></h1><p class="lead">Консультирует клиентов, отвечает на вопросы и принимает заявки круглосуточно. Вы занимаетесь развитием бизнеса — рутину берёт на себя ИИ.</p><div class="perks"><span>Работа 24/7</span><span>От 6 990 ₽</span><span>Бесплатное демо до оплаты</span></div><div class="hero-cta"><a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=maket" target="_blank" rel="noopener">Получить бесплатное демо <span class="btn-arrow">↗</span></a><a class="btn" href="#examples">Посмотреть примеры ↘</a></div><p class="proof">Сначала покажем, как бот работает именно для вашего бизнеса. Решение о запуске принимаете после демонстрации.</p></div>
     <div class="demo" id="demo" aria-label="Демонстрация работы ботов и автоматизации">
       <div class="tabs" role="tablist" id="tabs">
         <button class="tab" role="tab" aria-selected="true" data-s="kids">Бот для записи</button>
@@ -486,192 +540,89 @@ dialog.dlg::backdrop{background:rgba(8,6,7,.8);-webkit-backdrop-filter:blur(6px)
         </div>
         <aside class="admin" id="admin" aria-live="polite"><h4><span class="dot"></span><span id="at">Заявка на пробное</span></h4><dl id="ad"></dl></aside>
       </div>
-      <div class="demo-note">демо-диалог · вымышленная компания · данные придуманы</div>
+      <div class="demo-note">Демо · вымышленные данные · автозапись требует интеграции</div>
     </div>
   </div>
 </section>
 
 <div class="mq" aria-hidden="true"><div class="mq-in" id="mq"></div></div>
 
-<section class="sec" id="market">
-  <div class="wrap">
-    <div class="section-head rv-in">
-      <div><div class="kicker">00 // рынок</div><h2>Боты уже<br>стали нормой.</h2></div>
-      <p class="section-intro">Несколько цифр из открытых источников. Это оценки их авторов, а не наши результаты. Под каждой указан источник.</p>
-    </div>
-    <div class="stats">
-      <div class="card tick stat rv-in"><span class="num" data-to="35" data-pre="+" data-suf="%">+35%</span><p>рост спроса на разработку сложных ботов в MAX: март и первая половина апреля 2026 к январю</p><small>Оценка подрядчика Morizo · <a href="https://ppc.world/news/biznes-stal-na-35-chasche-zakazyvat-razrabotku-chat-botov-v-messendzhere-maks/" target="_blank" rel="noopener">PPC.world</a></small></div>
-      <div class="card tick stat rv-in"><span class="num" data-to="150000" data-suf="+">150&nbsp;000+</span><p>чат-ботов в MAX к концу апреля 2026, платформа открыла создание ботов осенью 2025</p><small><a href="https://www.sostav.ru/publication/v-max-poyavilos-bolee-150-tysyach-chat-botov-83629.html" target="_blank" rel="noopener">Sostav</a></small></div>
-      <div class="card tick stat rv-in"><span class="num" data-to="15" data-pre="до " data-suf="%">до 15%</span><p>обращений теряют клиники без «умных систем», по обзору рынка</p><small>Оценка обзора · <a href="https://workspace.ru/news/kak-ii-menyaet-rynok-chastnoy-mediciny-v-rossii-insayty-na-2026-god/" target="_blank" rel="noopener">Workspace</a></small></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="services">
-  <div class="wrap">
-    <div class="section-head rv-in">
-      <div><div class="kicker">01 // решения</div><h2>Что мы<br>автоматизируем.</h2></div>
-      <p class="section-intro">Три решения для разных задач. Их можно подключить отдельно или объединить.</p>
-    </div>
-    <div class="svc-grid">
-      <article class="card svc rv-in"><div class="svc-no">01 / BOT</div><h3>Чат-боты в Telegram и MAX</h3><p>Помогают выбрать услугу или занятие, собирают заявки и напоминают о записи.</p>
-        <div class="viz" aria-hidden="true"><div class="v-menu"><span>📅 Записаться</span><span>📋 Посмотреть услуги</span><span>📞 Связаться с администратором</span></div></div>
-        <ul class="tags"><li>запись</li><li>заявки</li><li>напоминания</li></ul></article>
-      <article class="card svc rv-in"><div class="svc-no">02 / AI</div><h3>ИИ-ассистенты</h3><p>Отвечают на вопросы по базе знаний вашей компании и понимают свободный текст. Если ответа в базе нет, зовут человека.</p>
-        <div class="viz" aria-hidden="true"><div class="v-ai"><div class="q">› Работаете в субботу?</div><div class="a">Да, с 10:00 до 16:00. Записать?</div></div></div>
-        <ul class="tags"><li>база знаний</li><li>свободный текст</li><li>передача человеку</li></ul></article>
-      <article class="card svc rv-in"><div class="svc-no">03 / FLOW</div><h3>Автоматизация процессов</h3><p>Передаём заявки в таблицу или CRM, уведомляем администратора и предлагаем освободившееся время клиентам, которые его ждут.</p>
-        <div class="viz" aria-hidden="true"><div class="v-flow"><div class="flow sm"><div class="fn"><b>Отмена</b></div><i class="fl"></i><div class="fn"><b>Новое время</b></div><i class="fl"></i><div class="fn"><b>Запись</b></div></div></div></div>
-        <ul class="tags"><li>таблицы</li><li>CRM</li><li>уведомления</li><li>сводки</li></ul></article>
-    </div>
-    <div class="card also rv-in"><p><b>Сопутствующее:</b> сайт-визитка, логотип и знак, motion-ролики. Делаем, если нужно упаковать бота в бренд.</p><a class="btn" href="https://t.me/NotYet_agencyBot?start=extra" target="_blank" rel="noopener">Обсудить <span class="btn-arrow">↗</span></a></div>
-  </div>
-</section>
-
-<section class="sec" id="niches">
-  <div class="wrap">
-    <div class="section-head rv-in">
-      <div><div class="kicker">02 // для кого</div><h2>Там, где заявки<br>теряются.</h2></div>
-      <p class="section-intro">Если администратор каждый день отвечает на одни и те же вопросы или собирает заявки вручную, часть этой работы можно автоматизировать.</p>
-    </div>
-    <div class="niches">
-      <article class="card niche rv-in">
-        <h3>Салоны и студии красоты</h3>
-        <div><h5>Что отнимает время</h5><p>Клиенты уточняют цены и свободные часы, а после отмены администратор вручную ищет, кого записать.</p></div>
-        <div><h5>Что делаем</h5><p>ИИ отвечает по вашему прайсу. Когда время освобождается, система предлагает его клиенту, который заранее попросил сообщить об этом.</p></div>
-      </article>
-      <article class="card niche rv-in">
-        <h3>Школы, детские центры и студии</h3>
-        <div><h5>Что отнимает время</h5><p>Перед пробным занятием нужно уточнить возраст, уровень и удобные дни. Это повторяется в каждой переписке.</p></div>
-        <div><h5>Что делаем</h5><p>Бот подсказывает подходящую группу, собирает заявку и передаёт её администратору. Подходит также спортивным клубам и танцевальным студиям.</p></div>
-      </article>
-      <article class="card niche rv-in"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#f5edef" stroke-width="1.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/><rect x="3" y="3" width="18" height="18" rx="4"/></svg></div>
-        <h3>Клиники и стоматологии</h3>
-        <div><h5>Что болит</h5><p>Заявки приходят ночью и в часы занятости, админ перезванивает не всем, запись не подтверждается.</p></div>
-        <div><h5>Что делаем</h5><p>Бот записывает пациента на время, подтверждает и напоминает. Жалобы и диагнозы не спрашивает, только контакт и время.</p></div>
-        <div class="src">В исследовании 79 офтальмологических клиник (III кв. 2026) 90% не показали стабильного автоподтверждения записи. <a href="https://www.sostav.ru/blogs/276638/114125" target="_blank" rel="noopener">Sostav</a></div></article>
-    </div>
-    <p class="more-n rv-in">Если вашей ниши нет в списке, расскажите, какая задача отнимает время. Покажем, как можно её автоматизировать.</p>
-  </div>
-</section>
-
-<section class="sec" id="projects">
-  <div class="wrap">
-    <div class="section-head rv-in">
-      <div><div class="kicker">03 // проекты</div><h2>Как это<br>выглядит.</h2></div>
-      <p class="section-intro">Каждый проект открывается: задача, схема работы и результат. Рядом честная пометка, демо это или собственный проект.</p>
-    </div>
-    <div class="projects" id="plist"></div>
-    <noscript><p class="proj-note">Для просмотра проектов включите JavaScript или напишите нам в Telegram, покажем в чате.</p></noscript>
-    <p class="proj-note rv-in">// «Демо»: проект собран студией без заказчика, названия и данные вымышлены. Реальные клиентские проекты показываем по запросу.</p>
-  </div>
-</section>
-
-<section class="sec" id="plans">
-  <div class="wrap">
-    <div class="section-head rv-in">
-      <div><div class="kicker">04 // пакеты</div><h2>Три уровня.<br>Один макет бесплатно.</h2></div>
-      <p class="section-intro">Сначала собираем рабочий макет под ваш бизнес бесплатно. Понравился, переходим к запуску. Нет, вы ничего не должны.</p>
-    </div>
-    <div class="plans">
-      <article class="card plan rv-in"><div class="pt"><h3>Старт</h3><span class="chip">бот-визитка</span></div>
-        <p class="for">Бот, который отвечает на типовые вопросы и принимает заявки.</p>
-        <div class="price"><b>10 490 ₽</b></div>
-        <ul><li>Бот в Telegram или MAX</li><li>Информация о компании, прайс, частые вопросы</li><li>Кнопка «оставить заявку»</li><li>Заявки приходят вам в личные сообщения</li><li>До двух раундов правок</li></ul>
-        <a class="btn" href="https://t.me/NotYet_agencyBot?start=plan_start" target="_blank" rel="noopener">Заказать «Старт» <span class="btn-arrow">↗</span></a></article>
-      <article class="card plan feat rv-in"><div class="pt"><h3>Рост</h3><span class="chip own">рекомендуем</span></div>
-        <p class="for">Запись на время и напоминания клиентам, со сводкой для владельца.</p>
-        <div class="price"><b>19 900 ₽</b></div>
-        <ul><li>Всё из «Старта»</li><li>Запись на время по вашему расписанию</li><li>Подтверждения и напоминания клиентам</li><li>Ежедневная сводка владельцу</li><li>До двух раундов правок</li></ul>
-        <a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=plan_growth" target="_blank" rel="noopener">Заказать «Рост» <span class="btn-arrow">↗</span></a></article>
-      <article class="card plan rv-in"><div class="pt"><h3>ИИ-автоматизация</h3><span class="chip">AI</span></div>
-        <p class="for">Ассистент на базе нейросети плюс подключение таблиц и CRM.</p>
-        <div class="price"><b>от 39 900 ₽</b></div>
-        <ul><li>Всё из «Роста»</li><li>ИИ-ассистент отвечает по базе знаний компании</li><li>Понимает свободный текст, голосовые по договорённости</li><li>Сложные вопросы передаёт человеку</li><li>Интеграции с таблицами и CRM под задачу</li></ul>
-        <a class="btn" href="https://t.me/NotYet_agencyBot?start=plan_ai" target="_blank" rel="noopener">Обсудить ИИ-пакет <span class="btn-arrow">↗</span></a></article>
-    </div>
-    <div class="plans-note rv-in">
-      <p><b>Поддержка:</b> от 1 500 ₽ в месяц за правки и мониторинг. В ИИ-пакете плата за нейросеть считается отдельно, мы называем её до старта.</p>
-      <p><b>Оплата:</b> 50% после согласования макета, 50% после согласования результата. Итоговую цену фиксируем до начала работы.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="process">
-  <div class="wrap">
-    <div class="section-head rv-in">
-      <div><div class="kicker">05 // процесс</div><h2>От заявки<br>до запуска.</h2></div>
-      <p class="section-intro">Четыре шага. Платить начинаете только после того, как увидите работающий макет.</p>
-    </div>
-    <div class="steps" id="steps">
-      <div class="step rv-in"><span class="sn">01</span><h3>Заявка</h3><p>Пишете в Telegram: чем занимаетесь и что хотите автоматизировать. Хватит пары предложений.</p></div>
-      <div class="step rv-in"><span class="sn">02</span><h3>Бесплатный макет</h3><p>Собираем рабочее демо бота под ваш бизнес. Обычно это один-три дня.</p></div>
-      <div class="step rv-in"><span class="sn">03</span><h3>Запуск</h3><p>После вашего «да» и предоплаты 50% подключаем бота. В MAX после запуска идёт модерация до 48 рабочих часов.</p></div>
-      <div class="step rv-in"><span class="sn">04</span><h3>Поддержка</h3><p>Правим, дополняем базу знаний, смотрим, как бот работает на реальных клиентах.</p></div>
-    </div>
-  </div>
-</section>
-
+<section class="sec" id="services"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">02 // возможности</div><h2>Что возьмёт на себя ИИ?</h2></div></div>
+<div class="tiles "><article class="card tile rv-in"><div class="kicker">01<svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3a9 9 0 1 0 .01 0M12 7v5l4 2"/></svg></div><h3>Консультации 24/7</h3><p>Отвечает на вопросы клиентов в любое время суток, включая выходные и праздники.</p></article>
+<article class="card tile rv-in"><div class="kicker">02<svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h9l9 9-9 9-9-9ZM8 8h.1"/></svg></div><h3>Ответы по вашему прайсу</h3><p>Рассказывает об услугах, стоимости, условиях и продолжительности процедур или занятий.</p></article>
+<article class="card tile rv-in"><div class="kicker">03<svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M5 5h14v16H5ZM9 3h6v4H9ZM8 13l3 3 5-6"/></svg></div><h3>Приём заявок</h3><p>Уточняет пожелания клиента, собирает необходимые данные и передаёт заявку администратору.</p></article>
+<article class="card tile rv-in"><div class="kicker">04<svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M3 7h6m4 0h8M3 17h11m4 0h3M9 5h4v4H9ZM14 15h4v4h-4Z"/></svg></div><h3>Подбор услуг</h3><p>Помогает клиенту подобрать подходящую услугу, направление или группу.</p></article>
+<article class="card tile rv-in"><div class="kicker">05<svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M4 17h16l-2-4V9a6 6 0 0 0-12 0v4ZM10 20q2 2 4 0"/></svg></div><h3>Уведомления</h3><p>Передаёт информацию о новых обращениях ответственному сотруднику.</p></article>
+<article class="card tile rv-in"><div class="kicker">06<svg aria-hidden="true" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"><path d="M3 3h7v7H3ZM14 14h7v7h-7ZM10 6h7v5M14 18H6v-5"/></svg></div><h3>Автоматизация процессов</h3><p>Дополнительные интеграции с таблицами, системами записи и CRM по согласованию.</p></article>
+</div>
+</div></section>
+<section class="sec" id="examples"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">03 // интерактивное демо</div><h2>Попробуйте в роли клиента.</h2></div></div>
+<div class="card trial"><div><div class="kicker">Секция плавания · демо</div><h3>Подберите группу для ребёнка</h3><p>Выберите ответ в чате. В конце увидите, что получит администратор. Все данные вымышлены.</p><div id="ticket" aria-live="polite"></div></div><div><div id="thread" aria-live="polite"></div><div id="choices"></div></div></div>
+<a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=demo" target="_blank" rel="noopener">Получить бесплатное демо <span class="btn-arrow">↗</span></a>
+</div></section>
+<section class="sec" id="projects"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">04 // портфолио</div><h2>Проекты студии.</h2></div></div>
+<div id="clients"></div><div class="projects" id="plist"></div><p class="proj-note">В демопроектах используются вымышленные компании и данные. Для автоматической записи нужна совместимая система бронирования.</p>
+</div></section>
+<section class="sec" id="niches"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">05 // сферы</div><h2>Для вашего бизнеса.</h2></div></div>
+<div class="tiles pairs"><article class="card tile rv-in"><div class="kicker">01</div><h3>Спортивные клубы и секции</h3><p>Консультирует родителей, рассказывает о расписании и стоимости, помогает подобрать группу и оставить заявку на пробную тренировку.</p></article>
+<article class="card tile rv-in"><div class="kicker">02</div><h3>Детские развивающие центры</h3><p>Уточняет возраст ребёнка и интересы, предлагает занятия и собирает контакты родителей.</p></article>
+<article class="card tile rv-in"><div class="kicker">03</div><h3>Танцевальные студии</h3><p>Помогает выбрать стиль танца и группу по уровню подготовки, подсказывает, что взять на занятие.</p></article>
+<article class="card tile rv-in"><div class="kicker">04</div><h3>Салоны красоты и массажные студии</h3><p>Рассказывает об услугах и стоимости, уточняет пожелания клиента и передаёт заявку администратору.</p></article>
+<article class="card tile rv-in"><div class="kicker">05</div><h3>Фитнес-клубы</h3><p>Сравнивает абонементы, рассказывает о тренерах и принимает заявки на вводную тренировку.</p></article>
+<article class="card tile rv-in"><div class="kicker">06</div><h3>Образовательные и языковые школы</h3><p>Помогает выбрать программу обучения, отвечает на частые вопросы и принимает заявки на пробное занятие.</p></article>
+<article class="card tile rv-in"><div class="kicker">07</div><h3>Автосервисы и детейлинг</h3><p>Уточняет марку автомобиля и вид работ, передаёт мастеру запрос на расчёт стоимости.</p></article>
+<article class="card tile rv-in"><div class="kicker">08</div><h3>Другие сферы услуг</h3><p>Уточняет задачу и удобный способ связи, чтобы сотрудник мог сразу подготовить предложение.</p></article>
+</div>
+</div></section>
+<section class="sec" id="business"><div class="wrap card launch rv-in"><div><div class="kicker">NOT YET. BUSINESS START</div><h2>Только открываете бизнес?</h2><h3>Начните принимать заявки с первого дня.</h3><p>Пока вы занимаетесь открытием и развитием бизнеса, ваш ИИ-ассистент поможет клиентам узнать об услугах, ценах и оставить заявку в любое время суток.</p></div><div class="plan"><ul><li>Индивидуальная настройка под ваш бизнес.</li><li>Оформление в фирменном стиле.</li><li>Консультации клиентов 24/7.</li><li>Приём заявок.</li><li>QR-код для размещения в заведении.</li><li>14 дней технической поддержки.</li><li>Бесплатная демонстрация перед запуском.</li></ul><div class="price"><b>От 6 990 ₽</b></div><a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=business_start" target="_blank" rel="noopener">Получить бесплатный макет <span class="btn-arrow">↗</span></a></div></div></section><section class="sec" id="plans"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">07 // стоимость</div><h2>Тарифы.</h2></div></div>
+<div class="plans"><article class="card plan rv-in "><div class="pt"><h3>START</h3></div><p class="for">Для первого знакомства с автоматизацией и небольшого бизнеса.</p><div class="price"><b>6 990 ₽</b></div><ul><li>ИИ-ассистент в одном мессенджере.</li><li>Индивидуальная настройка.</li><li>База знаний компании.</li><li>Консультации клиентов 24/7.</li><li>Ответы по услугам и ценам.</li><li>Сбор заявок.</li><li>Уведомления администратору.</li><li>До двух раундов правок.</li><li>14 дней технической поддержки.</li></ul><a class="btn " href="https://t.me/NotYet_agencyBot?start=plan_start" target="_blank" rel="noopener">Выбрать Start <span class="btn-arrow">↗</span></a></article>
+<article class="card plan rv-in feat"><div class="pt"><h3>BUSINESS</h3><span class="chip own">Рекомендуем</span></div><p class="for">Для бизнеса, которому нужна более глубокая автоматизация работы с клиентами.</p><div class="price"><b>11 990 ₽</b></div><ul><li>Всё из тарифа Start.</li><li>Расширенные сценарии общения.</li><li>Напоминания клиентам.</li><li>Интеграция с таблицами.</li><li>Дополнительные сценарии обработки заявок.</li><li>Расширенная настройка уведомлений.</li><li>30 дней технической поддержки.</li></ul><a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=plan_growth" target="_blank" rel="noopener">Выбрать Business <span class="btn-arrow">↗</span></a></article>
+<article class="card plan rv-in "><div class="pt"><h3>PRO</h3></div><p class="for">Индивидуальное решение для сложных бизнес-процессов.</p><div class="price"><b>от 19 990 ₽</b></div><ul><li>Всё из тарифа Business.</li><li>Индивидуальная логика работы.</li><li>Интеграции с CRM по согласованию.</li><li>Расширенная аналитика.</li><li>Сложные автоматизированные сценарии.</li><li>Дополнительные интеграции.</li><li>60 дней технической поддержки.</li></ul><a class="btn " href="https://t.me/NotYet_agencyBot?start=plan_ai" target="_blank" rel="noopener">Обсудить проект <span class="btn-arrow">↗</span></a></article>
+</div><div class="plans-note"><p>Бесплатная демонстрация доступна для каждого тарифа. Итоговая стоимость и функциональность согласовываются до начала разработки.</p><p>Оплата в два этапа — 50% после согласования макета и 50% после согласования результата.</p><p>Дополнительное техническое сопровождение — от 1 490 ₽ в месяц.</p><p>Возможные расходы на сторонние сервисы, нейросети и инфраструктуру согласовываются заранее.</p></div>
+</div></section>
+<section class="sec" id="process"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">08 // разработка</div><h2>От идеи до запуска.</h2></div></div>
+<div class="steps" id="steps"><div class="step rv-in"><span class="sn">01</span><h3>Знакомство</h3><p>Вы рассказываете о своём бизнесе и задачах, которые хотите автоматизировать.</p></div><div class="step rv-in"><span class="sn">02</span><h3>Бесплатная демонстрация</h3><p>Мы создаём персональный макет, который можно самостоятельно протестировать.</p></div><div class="step rv-in"><span class="sn">03</span><h3>Согласование</h3><p>Утверждаем функциональность, стоимость и сроки разработки.</p></div><div class="step rv-in"><span class="sn">04</span><h3>Запуск</h3><p>Настраиваем и подключаем готового ИИ-ассистента.</p></div><div class="step rv-in"><span class="sn">05</span><h3>Поддержка</h3><p>Помогаем освоить продукт, исправляем ошибки и сопровождаем проект в рамках выбранного тарифа.</p></div></div>
+</div></section>
 <section class="sec" id="reviews">
   <div class="wrap">
     <div class="section-head rv-in">
-      <div><div class="kicker">06 // отзывы</div><h2>Первые<br>заказчики.</h2></div>
-      <p class="section-intro">Это отзывы о наших проектах в дизайне и анимации. Отзывы о ботах появятся здесь после первых запусков.</p>
+      <div><div class="kicker">09 // отзывы</div><h2>Отзывы клиентов.</h2></div>
+      <p class="section-intro">Это отзывы о наших проектах в дизайне и анимации.</p>
     </div>
     <div class="rv-grid">
       <div class="rv-in"><div class="card rv-card tick"><div class="rv-q" aria-hidden="true">&ldquo;</div>
         <blockquote>Благодарю NOT YET. за <em>креативный подход, добросовестную работу и продуманность решений.</em> С удовольствием буду рекомендовать студию своим коллегам!</blockquote>
         <div class="rv-who"><div class="rv-av" aria-hidden="true">РЭУ</div><div><b>РЭУ имени Г. В. Плеханова</b><span>Кафедра таможенного дела</span></div><span class="chip">Дизайн и анимация</span></div>
-        <div class="rv-meta"><div><i>Что делали</i><b>Логотип и анимация</b></div><div><i>Стоимость заказа</i><b>5 000 ₽</b></div></div></div></div>
+        <div class="rv-meta"><div><i>Что делали</i><b>Логотип и анимация</b></div></div></div></div>
       <div class="rv-in"><div class="card rv-card tick"><div class="rv-q" aria-hidden="true">&ldquo;</div>
         <blockquote>Not Yet, <em>спасибо за анимацию нашего значка бренда</em>🙏 Смотрится очень эффектно.</blockquote>
-        <div class="rv-who"><div class="rv-av" aria-hidden="true">Ц&amp;Д</div><div><b>Цветы &amp; Джаз</b><span>Отзыв заказчика</span></div><span class="chip">Дизайн и анимация</span></div>
+        <div class="rv-who"><div class="rv-av" aria-hidden="true">Ц&amp;Д</div><div><b>Цветы &amp; Джаз</b><span>Отзыв заказчика</span></div><span class="chip">Анимация</span></div>
         <div class="rv-meta"><div><i>Что делали</i><b>Анимация значка бренда</b></div><div><i>Формат</i><b>Бартер</b></div></div></div></div>
     </div>
-    <p class="proj-note rv-in">// Подробности проектов и работы показываем по запросу.</p>
-  </div>
-</section>
-
-<section class="sec" id="faq">
-  <div class="wrap">
-    <div class="section-head rv-in"><div><div class="kicker">07 // вопросы</div><h2>Частые<br>вопросы.</h2></div></div>
-    <div class="faq-list rv-in">
-      <details class="fq"><summary>Telegram или MAX: что выбрать?</summary><p>Делаем под оба. Telegram запускается быстрее. В MAX бот проходит модерацию платформы до 48 рабочих часов, а для создания нужен профиль владельца с подтверждением через Госуслуги. Самозанятый может создать до двух ботов, организации и ИП до пяти. Часто ставим одного и того же бота в оба мессенджера.</p></details>
-      <details class="fq"><summary>Что значит «макет бесплатно»?</summary><p>Мы собираем рабочее демо бота под ваш бизнес до оплаты. Вы пробуете его сами, как клиент. Не понравилось, вы ничего не должны.</p></details>
-      <details class="fq"><summary>Кому принадлежит бот?</summary><p>Бот регистрируется на ваш аккаунт. Это важно в MAX: платформа не описывает передачу владения ботом, поэтому мы сразу создаём его на вас, а не переоформляем потом.</p></details>
-      <details class="fq"><summary>Что с персональными данными?</summary><p>Бот запрашивает согласие на обработку и даёт ссылку на политику конфиденциальности. Для клиник мы не собираем жалобы и диагнозы, только контакт и время приёма. Требования к хранению данных, включая размещение серверов, обсуждаем до запуска и подбираем вариант под вашу ситуацию. Мы не юристы, при сомнениях советуем свериться со специалистом.</p></details>
-      <details class="fq"><summary>Чем ИИ-ассистент отличается от обычного бота?</summary><p>Обычный бот работает по кнопкам и заранее прописанным сценариям. ИИ-ассистент понимает свободный текст и отвечает по базе знаний, которую вы нам дали: прайс, график, правила. Сложные вопросы он передаёт человеку.</p></details>
-      <details class="fq"><summary>А если ИИ ошибётся?</summary><p>Ошибки возможны у любой нейросети, поэтому мы ограничиваем ассистента вашей базой знаний и настраиваем передачу человеку, когда ответа нет. Первые недели смотрим диалоги вместе с вами и дополняем базу.</p></details>
-      <details class="fq"><summary>Как проходит оплата?</summary><p>Предоплата 50% после согласования макета и 50% после согласования результата. Итоговую цену фиксируем в предложении до начала работы. Исполнитель самозанятый, чек формируется через «Мой налог».</p></details>
-      <details class="fq"><summary>Что нужно от меня?</summary><p>Описание услуг и прайс, график работы, частые вопросы клиентов, контакт того, кому отправлять заявки, и доступ к аккаунту мессенджера, на который регистрируется бот.</p></details>
-      <details class="fq"><summary>Сколько правок включено?</summary><p>До двух раундов правок входят в стоимость. Дополнительные правки обсуждаем отдельно.</p></details>
-      <details class="fq"><summary>Вы делаете ещё сайты и логотипы?</summary><p>Да, как сопутствующие услуги: сайт-визитка, логотип и знак, motion-ролики. Основное направление студии теперь боты и ИИ-автоматизация.</p></details>
-    </div>
-  </div>
-</section>
-
+<div class="rv-grid" id="botReviews"></div></div></section><section class="sec" id="faq"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">10 // FAQ</div><h2>Частые вопросы.</h2></div></div>
+<div class="faq-list rv-in"><details class="fq"><summary>Что такое ИИ-администратор?</summary><p>Это помощник в мессенджере. Он отвечает на вопросы об услугах и передаёт заявки вашей команде.</p></details>
+<details class="fq"><summary>Чем он отличается от обычного чат-бота?</summary><p>Обычный бот ведёт по заданным кнопкам. ИИ понимает вопросы в свободной форме и составляет ответ по материалам компании.</p></details>
+<details class="fq"><summary>Можно ли попробовать бота до оплаты?</summary><p>Да. Вы бесплатно тестируете персональный макет и сами решаете, запускать ли проект.</p></details>
+<details class="fq"><summary>Сколько времени занимает разработка?</summary><p>Срок зависит от сценариев и интеграций. Согласуем его до начала работ.</p></details>
+<details class="fq"><summary>В каких мессенджерах работает бот?</summary><p>Работаем с Telegram и MAX. До разработки уточним, какие функции доступны на выбранной площадке.</p></details>
+<details class="fq"><summary>Может ли бот отвечать по моему прайсу?</summary><p>Да. Передайте актуальный прайс, длительность услуг и условия, которые влияют на цену.</p></details>
+<details class="fq"><summary>Что происходит, если бот не знает ответа?</summary><p>Заранее согласуем, как поступать в таких случаях. Например, можно передавать вопрос администратору.</p></details>
+<details class="fq"><summary>Какие данные нужны для разработки?</summary><p>Для демо достаточно описания услуг, цен и частых вопросов. Для записи пригодятся расписание и правила подтверждения.</p></details>
+<details class="fq"><summary>Нужно ли платить каждый месяц?</summary><p>Дополнительное сопровождение стоит от 1 490 ₽ в месяц. Возможные регулярные расходы на сторонние сервисы обсудим заранее.</p></details>
+<details class="fq"><summary>Можно ли изменить информацию после запуска?</summary><p>Да. Способ обновления прайса и расписания, объём работ и стоимость согласуем с вами.</p></details>
+<details class="fq"><summary>Подойдёт ли бот для бизнеса, который только открывается?</summary><p>Да. Для старта можно подготовить ответы по первым услугам и принимать заявки ещё до открытия.</p></details>
+<details class="fq"><summary>Как происходит оплата?</summary><p>Первые 50% вы вносите после согласования макета, остальные 50% — после согласования результата.</p></details>
+<details class="fq"><summary>Что входит в техническую поддержку?</summary><p>Помогаем освоить ассистента и исправляем ошибки. Поддержка длится 14 дней в Start, 30 в Business и 60 в Pro. Объём сопровождения фиксируем до запуска.</p></details>
+</div>
+</div></section>
 <section class="sec" id="contact" style="padding-top:40px">
   <div class="wrap">
     <div class="card contact-card rv-in tick">
-      <div class="kicker">08 // начать</div>
-      <h2>Покажем, как это будет работать у вас.</h2>
-      <p>Напишите, чем занимаетесь и что хотите автоматизировать. Соберём бесплатный макет, посмотрите и решите.</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=maket" target="_blank" rel="noopener">Написать в Telegram <span class="btn-arrow">↗</span></a>
-        <a class="btn" href="mailto:notyet.agency.co@gmail.com?subject=%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20NOT%20YET.&body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%0A%0A%D0%A7%D0%B5%D0%BC%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D0%B5%D1%82%D0%B5%D1%81%D1%8C%3A%20%0A%D0%A7%D1%82%D0%BE%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D0%B7%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D1%8C%3A%20%0A%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%BE%D1%82%D0%B2%D0%B5%D1%82%D0%B0%3A%20">Написать на почту</a>
-      </div>
-      <div class="hint">Бот принимает заявки сразу, отвечаем лично, обычно в течение рабочего дня. Почта: <a href="mailto:notyet.agency.co@gmail.com">notyet.agency.co@gmail.com</a>.</div>
-    </div>
-  </div>
-</section>
-</main>
-
-<section class="wrap soc" id="social">
+<div class="kicker">11 // начать</div><h2>Посмотрите, как ИИ будет работать именно в вашем бизнесе.</h2><p>Создадим персональную демонстрацию на основе ваших услуг и ответим на вопросы. Бесплатно и без обязательств.</p><div class="cta-row"><a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=final_demo" target="_blank" rel="noopener">Получить бесплатное демо <span class="btn-arrow">↗</span></a><a class="btn " href="https://t.me/NotYet_agencyBot?start=site" target="_blank" rel="noopener">Обсудить задачу <span class="btn-arrow">↗</span></a></div></div></div></section></main><section class="wrap soc" id="social">
   <div class="kicker">Мы на связи</div>
   <div class="soc-row">
-    <a class="soc-i" href="https://t.me/NotYet_agencyBot?start=maket" target="_blank" rel="noopener" aria-label="Telegram: написать в бот"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span><span class="lb">Telegram</span></a>
+    <a class="soc-i" href="https://t.me/NotYet_agencyBot?start=site" target="_blank" rel="noopener" aria-label="Telegram: написать в бот"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span><span class="lb">Telegram</span></a>
     <a class="soc-i" href="mailto:notyet.agency.co@gmail.com" aria-label="Почта: notyet.agency.co@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3 7.5 9 6.5 9-6.5"/></svg></span><span class="lb">Почта</span></a>
-    <a class="soc-i" href="https://www.tiktok.com/@not.yet567" target="_blank" rel="noopener" aria-label="TikTok: @not.yet567"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v11.2a3.7 3.7 0 1 1-3.7-3.7"/><path d="M14 3c.3 2.6 2.1 4.4 5 4.6"/></svg></span><span class="lb">TikTok</span></a>
   </div>
 </section>
 
@@ -696,7 +647,7 @@ function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAl
 
 /* marquee */
 (function(){
-  var w=['Telegram','MAX','ИИ-ассистенты','Заявки','Запись','Расчёт цены','Напоминания','Сводки','Интеграции','База знаний','Передача человеку'];
+  var w=['Telegram','MAX','ИИ-ассистенты','Заявки','Консультации','Подбор услуг','Напоминания','Интеграции','База знаний','Передача человеку'];
   var h='';for(var i=0;i<2;i++){w.forEach(function(x){h+='<span>'+x+'</span>'})}
   var el=$('#mq');el.innerHTML='<div style="display:flex">'+h+'</div><div style="display:flex">'+h+'</div>';
 })();
@@ -727,24 +678,9 @@ document.addEventListener('pointermove',function(e){
   var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px');
 },{passive:true});
 
-/* counters */
-(function(){
-  var els=$$('.num[data-to]');
-  function fmt(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,' ')}
-  function run(el){
-    var to=+el.dataset.to,pre=el.dataset.pre||'',suf=el.dataset.suf||'';
-    if(RM){el.textContent=pre+fmt(to)+suf;return}
-    var t0=performance.now(),d=1600;
-    (function f(t){var k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3);el.textContent=pre+fmt(to*e)+suf;if(k<1)requestAnimationFrame(f)})(t0);
-  }
-  if(!('IntersectionObserver' in window)){return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){run(e.target);io.unobserve(e.target)}})},{threshold:.5});
-  els.forEach(function(e){io.observe(e)});
-})();
-
 /* intro: логотип собирается из «данных» */
 (function(){
-  var INTRO_ONCE=false;
+  var INTRO_ONCE=true;
   var el=document.getElementById('intro');if(!el)return;
   var skip=RM;try{if(INTRO_ONCE&&sessionStorage.getItem('nyi')==='1')skip=true}catch(e){}
   var cv=$('#ic'),ctx=cv&&cv.getContext&&cv.getContext('2d');
@@ -865,6 +801,39 @@ var SC={
    {b:'Готово! Вы записаны сегодня на 19:00.'}],
   admin:[['Событие','отмена в календаре'],['Кому предложили','клиенту из списка ожидания'],['Статус','19:00 подтверждено']]}
 };
+// Карточки клиентов добавляются только после согласования материалов.
+const clientProjects = [];
+const botReviews = []; // {author, service, text}
+for(const p of clientProjects.filter(p=>p.visible)){
+ const box=document.createElement('article');
+ box.className='card tile';
+ box.innerHTML='<div class="kicker">Клиентский проект</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.category)+' · '+esc(p.type)+'</p><p>'+esc(p.description)+'</p>'+Object.entries(p.sections).map(([k,v])=>'<details class="fq"><summary>'+esc(k)+'</summary><p>'+esc(v)+'</p></details>').join('');
+ $('#clients').append(box);
+}
+for(const r of botReviews){
+ const el=document.createElement('article');el.className='card rv-card';
+ el.innerHTML='<div class="kicker">'+esc(r.service)+'</div><blockquote>'+esc(r.text)+'</blockquote><b>'+esc(r.author)+'</b>';
+ $('#botReviews').append(el);
+}
+(function(){
+ const log=$('#thread'),choices=$('#choices'),ticket=$('#ticket');
+ function say(text,who='b'){const m=document.createElement('div');m.className='msg '+who;m.textContent=text;log.append(m)}
+ function ask(text,options,next){
+ say(text);choices.replaceChildren();
+ options.forEach(x=>{const b=document.createElement('button');b.className='btn';b.textContent=x;b.onclick=()=>{say(x,'u');next(x);choices.firstElementChild.focus({preventScroll:true})};choices.append(b)})
+ }
+ function begin(){
+ ticket.textContent='';log.replaceChildren();
+ ask('Здравствуйте! Сколько лет ребёнку?',['6 лет','9 лет'],age=>{
+ const group=age==='6 лет'?'5–7 лет':'8–10 лет';
+ ask('Группа '+group+' занимается по вторникам и субботам. Когда удобно прийти на пробное?', ['Во вторник в 18:00','В субботу в 11:00'],time=>{
+ ask('Передать заявку администратору? Он уточнит наличие мест в чате.',['Да, передать','Начать заново'],answer=>{
+ if(answer!=='Да, передать')return begin();
+ ticket.textContent='Заявка на пробное · '+group+' · '+time.toLowerCase()+' · ответить в чате';
+ ask('Демо завершено. Так выглядит заявка до подтверждения записи.',['Попробовать ещё раз'],begin)
+ })})})}
+ begin()
+})();
 var chat=$('#chat'),adm=$('#admin'),admD=$('#ad'),run=0,vis2=true;
 function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
 function esc(s){return String(s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
@@ -890,7 +859,7 @@ async function play(key){
     if(st.u){add('msg u',esc(st.u));await sleep(700)}
     if(my!==run)return;
     if(st.b){var t=add('typing','<i></i><i></i><i></i>');await sleep(950);if(my!==run)return;t.remove();add('msg b',esc(st.b));await sleep(550)}
-    if(st.k){
+    if(my!==run)return;if(st.k){
       var kb=add('keys',st.k.map(function(x){return '<span>'+esc(x)+'</span>'}).join(''));
       await sleep(1100);if(my!==run)return;
       kb.children[st.p].classList.add('pick');await sleep(550);if(my!==run)return;
@@ -928,13 +897,13 @@ var P=[
   mini:[['b','Освободилось время на 19:00'],['u','Подтвердить'],['b','Готово, вы записаны ✓']],
   blocks:[['Задача','После отмены администратору приходится искать, кого можно записать на освободившееся время.'],['Как работает','Клиент заранее выбирает удобный период. При отмене система предлагает подходящее время, а после подтверждения обновляет запись.'],['Что подключаем','Календарь или CRM с поддержкой нужной интеграции. Проверяем её перед запуском.']],
   flow:[['Отмена','в календаре'],['Предложение','клиенту из списка'],['Подтверждение','в чате'],['Запись','обновлена в календаре']],demo:'waitlist',
-  link:TG+'maket',linkText:'Обсудить такую автоматизацию'},
+  link:TG+'site',linkText:'Обсудить такую автоматизацию'},
  {id:'p-clinic',tag:'Демо',title:'Клиника: запись без звонков',pitch:'Пациент выбирает специалиста и время, бот подтверждает запись и напоминает о приёме.',
   mini:[['b','К какому специалисту?'],['u','Стоматолог'],['b','Записал ✓ Завтра, 12:00']],
   blocks:[['Задача','Администратор тратит время на согласование записи и напоминания.'],['Как работает','Бот предлагает время по расписанию, подтверждает запись и напоминает о приёме.'],['Данные','Для записи нужны только контакт, специалист и время.']],
   flow:[['Пациент','пишет в чат'],['Бот','предлагает время'],['Администратор','получает запись'],['Напоминание','перед приёмом']]},
  {id:'p-own',tag:'Собственный проект',own:true,title:'Бот NOT YET.',pitch:'Принимает заявки на студию, сортирует их и напоминает, если заявка осталась без ответа.',
-  mini:[['u','Нужен бот для салона'],['b','Какой срок и бюджет?'],['b','🔥 Горячая заявка → владельцу']],
+  mini:[['u','Нужен бот для салона'],['b','Какой срок и бюджет?'],['b','Горячая заявка → владельцу']],
   blocks:[['Что умеет','Рассказывает об услугах, ценах и сроках, принимает заявку: что нужно, срок, бюджет. На частые вопросы отвечает из базы, а если не знает, подключает нейросеть.'],['Оценка заявки','Каждую заявку помечает как горячую, тёплую или холодную и присылает владельцу уведомление в Telegram.'],['Не теряет клиентов','Если заявка остаётся без ответа больше часа, бот напоминает владельцу.']],
   flow:[['Заявка','из чата'],['Оценка','горячая, тёплая, холодная'],['Уведомление','владельцу в Telegram'],['Напоминание','через 60 минут']],link:TG+'case_bot',linkText:'Открыть бота в Telegram'}
 ];
@@ -942,7 +911,7 @@ var P=[
   var list=$('#plist'),dl=$('#dlgs'),h='',d='';
   P.forEach(function(p){
     h+='<button class="card pcard rv-in" type="button" data-open="'+p.id+'" aria-label="Открыть проект: '+p.title+'"><div class="pv" aria-hidden="true">'+p.mini.map(function(m){return '<span class="mb '+m[0]+'">'+m[1]+'</span>'}).join('')+'</div><div class="pb"><div class="t"><span class="chip'+(p.own?' own':'')+'">'+p.tag+'</span></div><h3>'+p.title+'</h3><p>'+p.pitch+'</p><span class="go">Открыть проект →</span></div></button>';
-    d+='<dialog class="dlg" id="'+p.id+'" aria-label="'+p.title+'"><button class="dlg-x" type="button" data-close>Закрыть ✕</button><div class="dlg-in"><div class="dlg-head"><span class="chip'+(p.own?' own':'')+'">'+p.tag+'</span><h3>'+p.title+'</h3><p>'+p.pitch+'</p></div><div class="dlg-flow"><h5>Схема работы</h5>'+flow(p.flow)+'</div><div class="dlg-blks">'+p.blocks.map(function(b){return '<div class="dlg-blk"><h5>'+b[0]+'</h5><p>'+b[1]+'</p></div>'}).join('')+'</div>'+(p.own?'<div class="dlg-note"><b>Реальный</b>Это рабочий бот студии: он принимает заявки на наши услуги.</div>':'<div class="dlg-note"><b>Демо</b>Проект собран студией без заказчика. Названия, цены и данные вымышлены, это показывает принцип.</div>')+'<div class="dlg-cta">'+(p.link?'<a class="btn btn-primary" href="'+p.link+'" target="_blank" rel="noopener">'+p.linkText+' <span class="btn-arrow">↗</span></a>':'<a class="btn btn-primary" href="'+TG+'case_'+p.id.slice(2)+'" target="_blank" rel="noopener">Хочу такого же бота <span class="btn-arrow">↗</span></a>')+(p.demo?'<button class="btn" type="button" data-replay="'+p.demo+'">Посмотреть демо ↑</button>':'')+'</div></div></dialog>';
+    d+='<dialog class="dlg" id="'+p.id+'" aria-label="'+p.title+'"><button class="dlg-x" type="button" data-close>Закрыть ✕</button><div class="dlg-in"><div class="dlg-head"><span class="chip'+(p.own?' own':'')+'">'+p.tag+'</span><h3>'+p.title+'</h3><p>'+p.pitch+'</p></div><div class="dlg-flow"><h5>Схема работы</h5>'+flow(p.flow)+'</div><div class="dlg-blks">'+p.blocks.map(function(b){return '<div class="dlg-blk"><h5>'+b[0]+'</h5><p>'+b[1]+'</p></div>'}).join('')+'</div>'+(p.own?'<div class="dlg-note"><b>Реальный</b>Это рабочий бот студии: он принимает заявки на наши услуги.</div>':'<div class="dlg-note"><b>Демо</b>Проект собран студией без заказчика. Автозапись требует подключения системы записи. Названия, цены и данные вымышлены, это показывает принцип.</div>')+'<div class="dlg-cta">'+(p.link?'<a class="btn btn-primary" href="'+p.link+'" target="_blank" rel="noopener">'+p.linkText+' <span class="btn-arrow">↗</span></a>':'<a class="btn btn-primary" href="'+TG+'case_'+p.id.slice(2)+'" target="_blank" rel="noopener">Хочу такого же бота <span class="btn-arrow">↗</span></a>')+(p.demo?'<button class="btn" type="button" data-replay="'+p.demo+'">Посмотреть демо ↑</button>':'')+'</div></div></dialog>';
   });
   list.innerHTML=h;dl.innerHTML=d;
   $$('.pcard',list).forEach(function(e,i){e.style.transitionDelay=((i%3)*70)+'ms';e.classList.add('in')});
@@ -963,4 +932,3 @@ window.addEventListener('hashchange',hashOpen);hashOpen();
 })();
 </script>
 </body>
-</html>
