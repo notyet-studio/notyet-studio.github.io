@@ -288,20 +288,6 @@ h1{font-size:clamp(36px,5.3vw,78px);line-height:.98;letter-spacing:-.05em;margin
 .step h3{font-size:20px;letter-spacing:-.02em;margin-bottom:8px}
 .step p{margin:0;color:var(--muted);font-size:14px}
 
-/* review */
-.rv-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:stretch}
-.rv-grid>div{display:flex}
-.rv-card{padding:34px 32px 28px;display:flex;flex-direction:column;width:100%}
-.rv-q{font-size:70px;line-height:.6;color:var(--wine-bright);font-weight:800}
-blockquote{margin:12px 0 24px;font-size:clamp(17px,1.7vw,21px);line-height:1.5;letter-spacing:-.01em}
-blockquote em{font-style:normal;color:#e8c2cd}
-.rv-who{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding-bottom:22px}
-.rv-av{width:46px;height:46px;border-radius:50%;background:var(--wine);display:grid;place-items:center;font-family:var(--mono);font-size:11px;font-weight:600}
-.rv-who b{display:block;font-size:15px}.rv-who span{font-size:13px;color:var(--muted)}
-.rv-meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:auto;padding-top:20px;border-top:1px solid var(--line-2)}
-.rv-meta i{display:block;font-style:normal;font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#8d7f86;margin-bottom:3px}
-.rv-note{margin:18px 0 0;color:#8d7f86;font-size:13px}
-
 /* faq */
 .faq-list{display:grid;gap:10px;max-width:880px}
 details.fq{border:1px solid var(--line);border-radius:12px;background:rgba(24,19,22,.6);transition:border-color .25s}
@@ -405,7 +391,6 @@ dialog.dlg::backdrop{background:rgba(8,6,7,.8);-webkit-backdrop-filter:blur(6px)
   .svc-grid{grid-template-columns:1fr}
   .steps{grid-template-columns:repeat(2,1fr)}.steps::before,.steps::after{display:none}
   .step{padding-top:56px;border:1px solid var(--line);border-radius:12px;background:rgba(24,19,22,.5)}
-  .rv-grid{grid-template-columns:1fr}
   .plan .for{min-height:0}
   .menu-toggle{display:block}
   .nav-links{position:fixed;top:76px;left:0;right:0;flex-direction:column;gap:0;padding:8px 24px 22px;background:rgba(16,13,15,.96);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid var(--line);transform:translateY(-12px);opacity:0;pointer-events:none;transition:.25s}
@@ -420,7 +405,6 @@ dialog.dlg::backdrop{background:rgba(8,6,7,.8);-webkit-backdrop-filter:blur(6px)
   .steps{grid-template-columns:1fr}
   .contact-card{padding:38px 22px}
   .dlg-in,.lg-doc .kr-in{padding:22px 18px 26px}
-  .rv-card{padding:26px 22px}
   .lead{font-size:16px}
   .hero-cta .btn{width:100%}
   .cta-row .btn{width:100%}
@@ -463,7 +447,7 @@ h1{font-size:clamp(28px,4.35vw,60px);line-height:1.09}
 .launch h3{margin-top:32px}
 .launch .plan{padding:0}
 .plan .pt{flex-wrap:wrap}
-.trial,#clients article,#botReviews article{margin-bottom:24px}
+.trial,#clients article{margin-bottom:24px}
 #thread{display:flex;flex-direction:column;gap:9px}
 #thread .msg{font-size:15px;padding:12px 16px}
 #choices .btn{font:600 14px Manrope,system-ui;border-color:var(--rose);padding:11px 16px}
@@ -471,9 +455,9 @@ h1{font-size:clamp(28px,4.35vw,60px);line-height:1.09}
 @media(min-width:981px){.steps{grid-template-columns:repeat(5,1fr)}.step{padding-inline:10px}.step h3{font-size:clamp(16px,1.5vw,20px)}}
 @media(max-width:1100px){.nav-links{gap:8px;font-size:10px}.plan{padding:24px 18px}}
 @media(max-width:980px){.nav-links{gap:0;max-height:calc(100dvh - 76px);overflow:auto;visibility:hidden}.nav-links.open{visibility:visible}.tiles{grid-template-columns:1fr 1fr}.trial,.launch{grid-template-columns:1fr}h1{font-size:clamp(26px,8.5vw,60px)}}
-@media(max-width:640px){.tiles{grid-template-columns:1fr}.btn{padding-inline:14px}.rv-who{flex-wrap:wrap}.hero{padding-top:96px}.hero-grid{gap:48px}.contact-card h2,h2{font-size:clamp(27px,8vw,42px)}.plan .price b{font-size:34px}.brandline .pipe{min-width:0}.rv-meta{flex-wrap:wrap}.tabs .tab{font-size:10px;padding:9px}.step,.tile,.plan,.dlg,.contact-card,.launch,.rv-card{overflow-wrap:anywhere}}
+@media(max-width:640px){.tiles{grid-template-columns:1fr}.btn{padding-inline:14px}.hero{padding-top:96px}.hero-grid{gap:48px}.contact-card h2,h2{font-size:clamp(27px,8vw,42px)}.plan .price b{font-size:34px}.brandline .pipe{min-width:0}.tabs .tab{font-size:10px;padding:9px}.step,.tile,.plan,.dlg,.contact-card,.launch{overflow-wrap:anywhere}}
 @media(max-width:369px){.mark{width:80px}.pn{width:40px;height:40px}.pipe .fl{min-width:8px}.btn{font-size:13px}}
-.ph-in div,.rv-meta i{color:var(--muted)}
+.ph-in div{color:var(--muted)}
 @media(max-width:1179px){.admin,.admin.show{display:block;opacity:1;transform:none;animation:none}}
 @media(prefers-reduced-motion:reduce){.m-fill,.m-dot,.msg,.admin.show{opacity:1!important;transform:none!important}.m-o,.m-rip,.m-shine{display:none}}
 
@@ -530,7 +514,7 @@ h1{font-size:clamp(28px,4.35vw,60px);line-height:1.09}
   <div class="wrap nav-inner">
     <a class="wordmark" href="#top" aria-label="NOT YET. — на главную">NOT YET<span>.</span></a>
     <nav class="nav-links" id="menu" aria-label="Основная навигация">
-<a href="#services">Возможности</a><a href="#examples">Демо</a><a href="#projects">Проекты</a><a href="#niches">Сферы</a><a href="#plans">Тарифы</a><a href="#process">Этапы</a><a href="#reviews">Отзывы</a><a href="#faq">FAQ</a>    </nav>
+<a href="#services">Возможности</a><a href="#examples">Демо</a><a href="#projects">Проекты</a><a href="#niches">Сферы</a><a href="#plans">Тарифы</a><a href="#process">Этапы</a><a href="#faq">FAQ</a>    </nav>
     <a class="nav-cta" href="https://t.me/NotYet_agencyBot?start=site" target="_blank" rel="noopener">Написать в Telegram <span aria-hidden="true">↗</span></a>
     <button class="menu-toggle" id="mt" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
   </div>
@@ -620,23 +604,7 @@ h1{font-size:clamp(28px,4.35vw,60px);line-height:1.09}
 <section class="sec" id="process"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">08 // разработка</div><h2>От идеи до запуска.</h2></div></div>
 <div class="steps" id="steps"><div class="step rv-in"><span class="sn">01</span><h3>Знакомство</h3><p>Вы рассказываете о своём бизнесе и задачах, которые хотите автоматизировать.</p></div><div class="step rv-in"><span class="sn">02</span><h3>Бесплатная демонстрация</h3><p>Мы создаём персональный макет, который можно самостоятельно протестировать.</p></div><div class="step rv-in"><span class="sn">03</span><h3>Согласование</h3><p>Утверждаем функциональность, стоимость и сроки разработки.</p></div><div class="step rv-in"><span class="sn">04</span><h3>Запуск</h3><p>Настраиваем и подключаем готового ИИ-ассистента.</p></div><div class="step rv-in"><span class="sn">05</span><h3>Поддержка</h3><p>Помогаем освоить продукт, исправляем ошибки и сопровождаем проект в рамках выбранного тарифа.</p></div></div>
 </div></section>
-<section class="sec" id="reviews">
-  <div class="wrap">
-    <div class="section-head rv-in">
-      <div><div class="kicker">09 // отзывы</div><h2>Отзывы клиентов.</h2></div>
-      <p class="section-intro">Это отзывы о наших проектах в дизайне и анимации.</p>
-    </div>
-    <div class="rv-grid">
-      <div class="rv-in"><div class="card rv-card tick"><div class="rv-q" aria-hidden="true">&ldquo;</div>
-        <blockquote>Благодарю NOT YET. за <em>креативный подход, добросовестную работу и продуманность решений.</em> С удовольствием буду рекомендовать студию своим коллегам!</blockquote>
-        <div class="rv-who"><div class="rv-av" aria-hidden="true">РЭУ</div><div><b>РЭУ имени Г. В. Плеханова</b><span>Кафедра таможенного дела</span></div><span class="chip">Дизайн и анимация</span></div>
-        <div class="rv-meta"><div><i>Что делали</i><b>Логотип и анимация</b></div></div></div></div>
-      <div class="rv-in"><div class="card rv-card tick"><div class="rv-q" aria-hidden="true">&ldquo;</div>
-        <blockquote>Not Yet, <em>спасибо за анимацию нашего значка бренда</em>🙏 Смотрится очень эффектно.</blockquote>
-        <div class="rv-who"><div class="rv-av" aria-hidden="true">Ц&amp;Д</div><div><b>Цветы &amp; Джаз</b><span>Отзыв заказчика</span></div><span class="chip">Анимация</span></div>
-        <div class="rv-meta"><div><i>Что делали</i><b>Анимация значка бренда</b></div><div><i>Формат</i><b>Бартер</b></div></div></div></div>
-    </div>
-<div class="rv-grid" id="botReviews"></div></div></section><section class="sec" id="faq"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">10 // FAQ</div><h2>Частые вопросы.</h2></div></div>
+<section class="sec" id="faq"><div class="wrap"><div class="section-head rv-in" style="grid-template-columns:1fr"><div><div class="kicker">10 // FAQ</div><h2>Частые вопросы.</h2></div></div>
 <div class="faq-list rv-in"><details class="fq"><summary>Что такое ИИ-администратор?</summary><p>Это помощник в мессенджере. Он отвечает на вопросы об услугах и передаёт заявки вашей команде.</p></details>
 <details class="fq"><summary>Чем он отличается от обычного чат-бота?</summary><p>Обычный бот ведёт по заданным кнопкам. ИИ понимает вопросы в свободной форме и составляет ответ по материалам компании.</p></details>
 <details class="fq"><summary>Можно ли попробовать бота до оплаты?</summary><p>Да. Вы бесплатно тестируете персональный макет и сами решаете, запускать ли проект.</p></details>
@@ -840,17 +808,11 @@ var SC={
 };
 // Карточки клиентов добавляются только после согласования материалов.
 const clientProjects = [];
-const botReviews = []; // {author, service, text}
 for(const p of clientProjects.filter(p=>p.visible)){
  const box=document.createElement('article');
  box.className='card tile';
  box.innerHTML='<div class="kicker">Клиентский проект</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.category)+' · '+esc(p.type)+'</p><p>'+esc(p.description)+'</p>'+Object.entries(p.sections).map(([k,v])=>'<details class="fq"><summary>'+esc(k)+'</summary><p>'+esc(v)+'</p></details>').join('');
  $('#clients').append(box);
-}
-for(const r of botReviews){
- const el=document.createElement('article');el.className='card rv-card';
- el.innerHTML='<div class="kicker">'+esc(r.service)+'</div><blockquote>'+esc(r.text)+'</blockquote><b>'+esc(r.author)+'</b>';
- $('#botReviews').append(el);
 }
 (function(){
  const log=$('#thread'),choices=$('#choices'),ticket=$('#ticket');
