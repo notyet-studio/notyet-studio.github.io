@@ -484,6 +484,10 @@ h1{font-size:clamp(28px,4.35vw,60px);line-height:1.09}
 .perks span:before{content:'✓ ';color:var(--rose)}
 .proof,.demo-note,.proj-note,.ph-in,.ph-top span,.hint{color:var(--muted)}
 .proof{max-width:510px;line-height:1.7;letter-spacing:0}
+.deals{display:flex;align-items:center;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;font-size:16px}
+.deals a{display:inline-flex;align-items:center;gap:6px;color:var(--rose);font-size:14px;font-weight:600;transition:color .2s}
+.deals a:hover,.deals a:focus-visible{color:var(--text);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:370px){.deals{font-size:14px;column-gap:12px}.deals a{font-size:13px}}
 .demo-note{text-align:center}
 .tiles{grid-template-columns:repeat(3,1fr)}
 .pairs,.trial,.launch{grid-template-columns:1fr 1fr}
@@ -595,7 +599,9 @@ h1{font-size:clamp(28px,4.35vw,60px);line-height:1.09}
           <div class="pn p3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-5 3 3 5-6"/></svg><span>бизнес</span></div>
         </div>
       </div>
-<h1>ИИ-администратор<br><span class="out">для вашего бизнеса.</span></h1><p class="lead">Консультирует клиентов, отвечает на вопросы и принимает заявки круглосуточно. Вы занимаетесь развитием бизнеса — рутину берёт на себя ИИ.</p><div class="perks"><span>Работа 24/7</span><span>От 6 990 ₽</span><span>Бесплатное демо до оплаты</span></div><div class="hero-cta"><a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=maket" target="_blank" rel="noopener">Получить бесплатное демо <span class="btn-arrow">↗</span></a><a class="btn" href="#examples">Посмотреть примеры ↘</a></div><p class="proof">Сначала покажем, как бот работает именно для вашего бизнеса. Решение о запуске принимаете после демонстрации.</p></div>
+<h1>ИИ-администратор<br><span class="out">для вашего бизнеса.</span></h1><p class="lead">Консультирует клиентов, отвечает на вопросы и принимает заявки круглосуточно. Вы занимаетесь развитием бизнеса — рутину берёт на себя ИИ.</p><div class="perks"><span>Работа 24/7</span><span>От 6 990 ₽</span><span>Бесплатное демо до оплаты</span></div><div class="hero-cta"><a class="btn btn-primary" href="https://t.me/NotYet_agencyBot?start=maket" target="_blank" rel="noopener">Получить бесплатное демо <span class="btn-arrow">↗</span></a><a class="btn" href="#examples">Посмотреть примеры ↘</a></div><p class="proof">Сначала покажем, как бот работает именно для вашего бизнеса. Решение о запуске принимаете после демонстрации.</p>
+      <p class="deals"><strong>Более 30 сделок</strong><a href="#reviews">Отзывы клиентов <span aria-hidden="true">↓</span></a></p>
+    </div>
     <div class="demo" id="demo" aria-label="Демонстрация работы ботов и автоматизации">
       <div class="tabs" role="tablist" id="tabs">
         <button class="tab" role="tab" aria-selected="true" data-s="kids">Бот для записи</button>
